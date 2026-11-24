@@ -1,10 +1,9 @@
-import Demo from "./Topic-1 Components/Demo";
+import Parent from "./Topic-2 Props/Parent";
 
 const App = () => {
   return (
     <div>
-      <h1>App Component</h1>
-      <Demo fullname={"Raj"} age={20} city={"Noida"} />
+      <Parent />
     </div>
   );
 };
