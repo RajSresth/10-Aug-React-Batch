@@ -1,6 +1,30 @@
+// ? flag = {element: {fullname}}
+const Child = (props) => {
+  const { fullname } = props.element;
 
-// default props
-// flag level destructuring
+  return (
+    <div>
+      <h2>Fullname: {fullname}</h2>
+    </div>
+  );
+};
+
+export default Child;
+
+// const Child = (props) => {
+
+//   return (
+//     <div>
+//       <h2>Fullname: {props.element}</h2>
+//     </div>
+//   );
+// };
+
+// export default Child;
+
+/**
+ * ! default props
+ * ! flag level destructuring
 const Child = ({ age=1, fullname="user", city="pune"}) => {
      
     return <div>
@@ -11,6 +35,4 @@ const Child = ({ age=1, fullname="user", city="pune"}) => {
 };
 
 export default Child;
-
-
-
+*/
