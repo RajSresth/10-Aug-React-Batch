@@ -22,12 +22,12 @@ export default App;
  */
 
 import React from "react";
-import Layout from "./Topic-7 Conditional Rendering/Layout";
+import Counter from "./Topic-8 useRef Hook/Counter";
 
 const App = () => {
   return (
     <div>
-      <Layout />
+      <Counter />
     </div>
   );
 };

@@ -39,21 +39,20 @@ React continuously evolve hota raha. Ye important milestones hain:
 
    Server Components, improved rendering architecture aur modern full-stack React ecosystem par focus badha.
 
-
 ## 1. What is React and its Features?
 
 React is an open-source JavaScript library developed by Meta for building fast, interactive, and reusable user interfaces, especially for single-page applications (SPAs).
 
-1. Component-Based Architecture – UI is divided into small, reusable components. 
-2. Virtual DOM – Efficiently updates only the required parts of the UI. 
-3. JSX – Allows writing HTML-like syntax inside JavaScript. 
-4. Declarative UI – Describe what the UI should look like; React handles the updates. 
-5. One-Way Data Flow – Data generally flows from parent to child through props. 
-6. Reusable Components – Components can be reused across different parts of an application. 
-7. State Management – Manages dynamic data using state. 
-8. Hooks – Provides hooks like useState, useEffect, useContext, and useRef. 
-9. Event Handling – Provides a consistent way to handle user interactions. 
-10. Fast Rendering – Uses reconciliation to efficiently update the actual DOM. 
+1. Component-Based Architecture – UI is divided into small, reusable components.
+2. Virtual DOM – Efficiently updates only the required parts of the UI.
+3. JSX – Allows writing HTML-like syntax inside JavaScript.
+4. Declarative UI – Describe what the UI should look like; React handles the updates.
+5. One-Way Data Flow – Data generally flows from parent to child through props.
+6. Reusable Components – Components can be reused across different parts of an application.
+7. State Management – Manages dynamic data using state.
+8. Hooks – Provides hooks like useState, useEffect, useContext, and useRef.
+9. Event Handling – Provides a consistent way to handle user interactions.
+10. Fast Rendering – Uses reconciliation to efficiently update the actual DOM.
 11. Strong Ecosystem – Supports libraries and tools such as React Router, Redux, and Next.js.
 
 ---
@@ -1505,6 +1504,10 @@ useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot?)
 - Used for DOM measurements and synchronous DOM manipulation.
 - Blocks browser painting until its callback finishes.
 - Should be used when the operation must complete before the user sees the updated UI.
+
+## 102 What is useRef Hook?
+
+useRef is a React Hook used to store mutable values that persist across re-renders without triggering a re-render when updated.
 
 ## 102. currently anyone can access your host or prticpant page by copying the url, how will you stop this?
 
