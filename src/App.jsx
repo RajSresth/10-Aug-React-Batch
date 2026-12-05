@@ -17,17 +17,17 @@ const App = () => {
 
 export default App;
 
-
  * ! Whenever state variable changes react will rerender the components
  */
+// import React from "react";
+// import Counter from "./Topic-8 useRef Hook/Counter";
 
-import React from "react";
-import Counter from "./Topic-8 useRef Hook/Counter";
+import Home from "./Topic-9 useEffect Hook/Home";
 
 const App = () => {
   return (
     <div>
-      <Counter />
+      <Home />
     </div>
   );
 };
